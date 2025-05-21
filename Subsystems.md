@@ -10,4 +10,4 @@ Overview of the major subsystems:
 ## Navigation
 
 - [Home](Home)
-- [Mission Overview](Mission Overview)
+- [Mission Overview](Mission-Overview)
